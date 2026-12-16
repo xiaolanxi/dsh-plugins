@@ -1,0 +1,38 @@
+{
+  "name": "dsh-oa-approval-workbench",
+  "version": "1.0.0",
+  "description": "OA approval workbench as a DSH right-sidebar tab: pending workflows with AI opinions, editable approvals, per-flow AI re-analysis with follow-up questions, one-click open for manual completion, and dry-run or batch submits. Requires the local OA data service on http://127.0.0.1:18900 (playwright-setup/fb-server.mjs) and a saved OA login state.",
+  "keywords": ["dsh", "plugin", "oa", "approval", "workflow", "workbench"],
+  "license": "MIT",
+  "type": "module",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/en.json",
+    "locale/zh.json",
+    "docs",
+    "icon.svg",
+    "README.md"
+  ],
+  "engines": {
+    "dsh": ">=0.3.0"
+  },
+  "dsh": {
+    "bundle": { "patch": "./cordis.patch.yml" },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-sidebar-right",
+        "@deepseek-ai/dsh-client-ui-session"
+      ]
+    }
+  }
+}

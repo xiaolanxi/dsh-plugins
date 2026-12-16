@@ -1,0 +1,7 @@
+# dsh-oa-approval-workbench — OA 待办审批工作台
+# One Host row; the Client half registers a right-Sidebar tab type through the
+# public two-stage path of @deepseek-ai/dsh-client-ui-sidebar-right.
+- insert:
+    - id: oa-approval-workbench
+      name: 'dsh-oa-approval-workbench'
+      config: {}
