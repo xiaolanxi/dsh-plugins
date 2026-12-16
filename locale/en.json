@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "OA approval workbench",
+    "description": "Right-sidebar workbench for OA to-do approvals over the local data service at http://127.0.0.1:18900: lists pending workflows with AI opinions and risk notes, lets you edit approval opinions, re-analyze one workflow with a follow-up question through the session model, open a workflow in a real browser window for manual completion, and run dry-run or batch submits.",
+    "detail": "docs/DETAIL.md"
+  }
+}
