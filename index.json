@@ -1,0 +1,27 @@
+{
+  "format": 1,
+  "title": { "en": "Fanwei DSH Plugin Market", "zh": "泛微 DSH 插件市场" },
+  "description": { "en": "In-house DSH plugins for the Fanwei OA platform.", "zh": "泛微 OA 平台内部 DSH 插件。" },
+  "metadata": {
+    "categories": { "productivity": { "title": { "en": "Productivity", "zh": "效率工具" } } },
+    "labels": { "internal": { "title": { "en": "Internal", "zh": "内部使用" } }, "requires-local-service": { "title": { "en": "Requires local service", "zh": "需要本地服务" } } },
+    "sortKeys": { "published": { "title": { "en": "Publish time", "zh": "发布时间" }, "order": "desc" } }
+  },
+  "plugins": [
+    {
+      "name": "dsh-oa-approval-workbench",
+      "title": { "en": "OA approval workbench", "zh": "OA 待办审批工作台" },
+      "description": { "en": "Right-sidebar workbench for OA to-do approvals: AI opinions, editable approvals, per-flow AI re-analysis, one-click open for manual completion, dry-run or batch submits. Requires the local OA data service on 127.0.0.1:18900.", "zh": "右侧栏 OA 待办审批工作台：AI 意见、可编辑审批、单流程 AI 追问重分析、一键打开流程人工补填、试运行/批量提交。需要本机 OA 数据服务（127.0.0.1:18900）。" },
+      "author": "xiaolanxi",
+      "metadata": { "category": "productivity", "keywords": ["oa", "approval", "workflow", "workbench"], "labels": ["internal", "requires-local-service"], "sortKeys": { "published": 1797505254 } },
+      "versions": [
+        {
+          "version": "1.0.0",
+          "publishTimestamp": 1797505254,
+          "source": { "type": "git", "url": "https://github.com/xiaolanxi/dsh-plugins", "commit": "0cfc216b04c3e1c2eddb8831cb7518149a5541b0" },
+          "engines": { "dsh": ">=0.3.0" }
+        }
+      ]
+    }
+  ]
+}
